@@ -829,3 +829,37 @@ main {
 
 }
 
+
+/* NEPTOLYN V2.1.5 - MOBILE RENDERING FIX */
+
+@media (max-width: 700px) {
+
+    .motion-mobile {
+        display: block;
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .motion-mobile img {
+        display: block;
+        width: 100%;
+        height: auto;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+
+    .motion-mobile::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: radial-gradient(
+            ellipse at center,
+            transparent 40%,
+            #0b1117 85%
+        );
+    }
+
+}
+
