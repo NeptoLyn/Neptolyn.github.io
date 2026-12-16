@@ -791,3 +791,41 @@ main {
 
 }
 
+
+/* NEPTOLYN - MOBILE ANIMATED WEBP */
+
+.motion-mobile {
+    display: none;
+}
+
+@media (max-width: 700px) {
+
+    .motion-visual video {
+        display: none;
+    }
+
+    .motion-mobile {
+        display: block;
+        width: 100%;
+    }
+
+    .motion-mobile img {
+        display: block;
+        width: 100%;
+        height: auto;
+
+        -webkit-mask-image: radial-gradient(
+            ellipse at center,
+            black 45%,
+            transparent 78%
+        );
+
+        mask-image: radial-gradient(
+            ellipse at center,
+            black 45%,
+            transparent 78%
+        );
+    }
+
+}
+

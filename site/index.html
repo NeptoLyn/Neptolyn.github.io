@@ -8,7 +8,7 @@
     <meta name="description" content="An independent digital space for technology, infrastructure, artificial intelligence and creative experimentation.">
 
     <link rel="icon" type="image/png" href="assets/branding/neptolyn-logo.png">
-    <link rel="stylesheet" href="css/style.css?v=2.1.2">
+    <link rel="stylesheet" href="css/style.css?v=2.1.4">
 </head>
 
 <body>
@@ -148,18 +148,22 @@
             <div class="motion-feature">
 
                 <div class="motion-visual">
-                    <video id="motion-video" autoplay
+                    <video id="motion-video"
                            muted
                            loop
                            playsinline
                            disablepictureinpicture
-                           preload="auto"
+                           preload="none"
                            poster="assets/motion/nms-002/poster.webp"
                            aria-label="The Pulse motion experiment">
                         <source src="assets/motion/nms-002/the-pulse-mobile.mp4" media="(max-width: 700px)" type="video/mp4">
                         <source src="assets/motion/nms-002/the-pulse.mp4"
                                 type="video/mp4">
                     </video>
+                    <picture class="motion-mobile">
+                        <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/nms-002/poster.webp">
+                        <img src="assets/motion/nms-002/the-pulse-mobile.webp" alt="The Pulse motion artwork" width="480" height="854">
+                    </picture>
                 </div>
 
                 <div class="motion-content">
@@ -211,7 +215,7 @@
         <span>BUILD. EXPERIMENT. EVOLVE.</span>
 <span>VERSION 2.1 / MOTION STUDIO</span>    </footer>
 
-    <script src="js/main.js?v=2.1.3"></script>
+    <script src="js/main.js?v=2.1.4"></script>
 
 </body>
 </html>
