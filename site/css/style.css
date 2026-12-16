@@ -564,3 +564,178 @@ main {
     }
 
 }
+/* =========================================
+   NEPTOLYN MOTION STUDIO — V2.1
+   ========================================= */
+
+.motion-section {
+    margin: 0 0 80px;
+}
+
+.motion-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: center;
+    gap: clamp(30px, 5vw, 80px);
+
+    padding: clamp(25px, 4vw, 60px);
+    background: linear-gradient(145deg, #121c24, #0b1117);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.motion-visual {
+    position: relative;
+    width: 100%;
+    max-width: 300px;
+    margin: auto;
+    overflow: hidden;
+
+    background: #080c10;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 0 40px rgba(0, 229, 204, 0.06);
+}
+
+.motion-visual video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
+    object-fit: contain;
+}
+
+.motion-content {
+    min-width: 0;
+}
+
+.motion-label {
+    color: var(--accent);
+    font-family: monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.motion-content h3 {
+    font-size: clamp(42px, 5vw, 76px);
+    line-height: 1.1;
+    letter-spacing: -3px;
+    margin: 20px 0;
+}
+
+.motion-content h3 span {
+    color: var(--accent);
+}
+
+.motion-content p {
+    max-width: 480px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.motion-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 28px 0;
+}
+
+.motion-tags span {
+    padding: 7px 12px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: var(--accent-muted);
+    color: var(--accent);
+    font-family: monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.motion-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-family: monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 700px) {
+
+    .motion-feature {
+        grid-template-columns: 1fr;
+        padding: 25px 20px;
+        gap: 35px;
+    }
+
+    .motion-visual {
+        max-width: 260px;
+    }
+
+    .motion-content {
+        text-align: center;
+    }
+
+    .motion-content p {
+        margin: auto;
+    }
+
+    .motion-tags {
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================================
+   MOTION STUDIO — SEAMLESS INTEGRATION
+   ========================================= */
+
+.motion-feature {
+    background: radial-gradient(
+        ellipse at 25% 50%,
+        #101a21 0%,
+        #0b1117 65%
+    );
+}
+
+.motion-visual {
+    max-width: 380px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.motion-visual video {
+    border: none;
+    border-radius: 0;
+    pointer-events: none;
+
+    mask-image: radial-gradient(
+        ellipse at center,
+        black 35%,
+        rgba(0, 0, 0, 0.95) 50%,
+        transparent 78%
+    );
+
+    -webkit-mask-image: radial-gradient(
+        ellipse at center,
+        black 35%,
+        rgba(0, 0, 0, 0.95) 50%,
+        transparent 78%
+    );
+}
+
+@media (max-width: 700px) {
+
+    .motion-visual {
+        max-width: 300px;
+    }
+
+}
+
