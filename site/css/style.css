@@ -739,3 +739,55 @@ main {
 
 }
 
+
+/* =========================================
+   NEPTOLYN V2.1.2 - MOBILE OPTIMISATION
+   ========================================= */
+
+@media (max-width: 700px) {
+
+    .hero-visual {
+        width: 100%;
+        max-width: 300px;
+        aspect-ratio: 1 / 1;
+        margin-inline: auto;
+    }
+
+    .orbit-one {
+        border-color: rgba(0, 229, 204, 0.35);
+        border-top-color: var(--accent);
+    }
+
+    .orbit-two {
+        border-color: rgba(0, 229, 204, 0.35);
+    }
+
+    .hero-visual img {
+        filter: drop-shadow(0 0 15px rgba(0, 229, 204, 0.35));
+    }
+
+    .motion-visual {
+        width: 100%;
+        max-width: 280px;
+        margin-inline: auto;
+    }
+
+    .motion-visual video {
+        width: 100%;
+        height: auto;
+
+        -webkit-mask-image: radial-gradient(
+            ellipse at center,
+            black 45%,
+            transparent 78%
+        );
+
+        mask-image: radial-gradient(
+            ellipse at center,
+            black 45%,
+            transparent 78%
+        );
+    }
+
+}
+
