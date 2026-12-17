@@ -1063,3 +1063,252 @@ main {
 .footer-socials svg {
     transition: color .25s ease;
 }
+
+/* =========================================
+   NEPTOLYN v2.2 — LIVING ARCHITECTURE
+   N-LABS / THE NEXT FRONTIER
+   ========================================= */
+
+.labs-experience {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    align-items: center;
+    max-width: 1280px;
+    min-height: 580px;
+    margin: 70px auto;
+    padding: 40px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.labs-experience-content {
+    position: relative;
+    z-index: 2;
+    padding: 30px 0;
+}
+
+.labs-eyebrow {
+    color: #43d9c5;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+.labs-experience h2 {
+    font-size: clamp(42px, 5vw, 76px);
+    line-height: 1.05;
+    font-weight: 500;
+    letter-spacing: -2px;
+    margin: 24px 0;
+}
+
+.labs-experience h2 span {
+    color: #43d9c5;
+}
+
+.labs-experience p {
+    max-width: 400px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #9ba6ad;
+}
+
+.labs-experience-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 32px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #87969e;
+}
+
+.labs-live-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #43d9c5;
+    box-shadow: 0 0 12px #43d9c5;
+}
+
+.labs-experience-visual {
+    position: relative;
+    width: 100%;
+    height: 620px;
+    overflow: hidden;
+
+    -webkit-mask-image: radial-gradient(
+        ellipse at 50% 52%,
+        black 25%,
+        rgba(0,0,0,0.95) 45%,
+        transparent 74%
+    );
+
+    mask-image: radial-gradient(
+        ellipse at 50% 52%,
+        black 25%,
+        rgba(0,0,0,0.95) 45%,
+        transparent 74%
+    );
+}
+
+.labs-experience-visual video,
+.labs-experience-visual img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 53%;
+    pointer-events: none;
+}
+
+#labs-cinematic {
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+
+#labs-cinematic.is-playing {
+    opacity: 1;
+}
+
+@media (max-width: 768px) {
+
+    .labs-experience {
+        grid-template-columns: 1fr;
+        margin: 30px auto;
+        padding: 24px;
+        min-height: auto;
+    }
+
+    .labs-experience-content {
+        text-align: center;
+        padding: 20px 0 0;
+    }
+
+    .labs-experience p {
+        margin-inline: auto;
+    }
+
+    .labs-experience-meta {
+        justify-content: center;
+    }
+
+    .labs-experience-visual {
+        height: 440px;
+        margin-top: -10px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #labs-cinematic {
+        display: none;
+    }
+
+}
+
+
+/* NEPTOLYN v2.2.1 — CINEMATIC DEPTH */
+
+.labs-experience::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 65%;
+    height: 85%;
+    transform: translateY(-50%);
+    background: radial-gradient(
+        ellipse at center,
+        rgba(43, 210, 190, 0.075),
+        rgba(43, 210, 190, 0.025) 35%,
+        transparent 70%
+    );
+    pointer-events: none;
+    z-index: -1;
+    animation: labs-atmosphere 8s ease-in-out infinite;
+}
+
+@keyframes labs-atmosphere {
+    0%, 100% {
+        opacity: 0.55;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+.labs-experience-visual {
+    transform: translate3d(
+        var(--labs-x, 0px),
+        var(--labs-y, 0px),
+        0
+    );
+    transition: transform 0.8s cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+.labs-experience h2 span {
+    text-shadow: 0 0 35px rgba(67, 217, 197, 0.15);
+}
+
+.labs-experience-meta {
+    position: relative;
+}
+
+.labs-experience-meta::after {
+    content: "";
+    width: 65px;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        rgba(67, 217, 197, 0.4),
+        transparent
+    );
+}
+
+.labs-reveal-ready .labs-experience-content {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.labs-reveal-ready.labs-visible .labs-experience-content {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .labs-experience::before {
+        width: 100%;
+        height: 65%;
+        top: 65%;
+    }
+
+    .labs-experience-visual {
+        transform: none;
+    }
+
+    .labs-experience-meta::after {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .labs-experience::before {
+        animation: none;
+    }
+
+    .labs-experience-visual {
+        transform: none;
+        transition: none;
+    }
+
+    .labs-reveal-ready .labs-experience-content {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
