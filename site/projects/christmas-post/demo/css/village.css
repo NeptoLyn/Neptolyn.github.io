@@ -1,0 +1,87 @@
+﻿/* Christmas Village v0.4.2 */
+
+.wonderland-tree {
+    width: clamp(200px, 26vw, 390px);
+    bottom: 8px;
+}
+
+.tree-right {
+    transform: none;
+}
+
+.village-character {
+    position: absolute;
+    pointer-events: none;
+    filter: drop-shadow(0 8px 12px #00000030);
+}
+
+.village-snowman {
+    width: clamp(85px, 10vw, 150px);
+    left: 19%;
+    bottom: 15px;
+}
+
+.village-reindeer {
+    width: clamp(100px, 12vw, 175px);
+    right: 19%;
+    bottom: 12px;
+}
+
+.tree-ambient {
+    background: radial-gradient(
+        ellipse,
+        #e6c98235,
+        transparent 70%
+    );
+}
+
+.festive-bottom {
+    display: none;
+}
+
+@media (max-width: 1100px) {
+    .wonderland-tree {
+        width: 220px;
+    }
+
+    .village-snowman {
+        width: 100px;
+        left: 12%;
+    }
+
+    .village-reindeer {
+        width: 115px;
+        right: 12%;
+    }
+}
+
+@media (max-width: 700px) {
+    .wonderland-tree {
+        width: 145px;
+        opacity: .6;
+    }
+
+    .village-snowman {
+        width: 65px;
+        left: 12%;
+        bottom: 0;
+        opacity: .6;
+    }
+
+    .village-reindeer {
+        width: 75px;
+        right: 12%;
+        bottom: 0;
+        opacity: .6;
+    }
+}
+
+/* SVG internal animations cannot be disabled by page CSS.
+   Hide animated illustrations for reduced-motion users. */
+
+@media (prefers-reduced-motion: reduce) {
+    .wonderland-tree,
+    .village-character {
+        display: none;
+    }
+}

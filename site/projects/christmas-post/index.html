@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Make your own interactive digital Christmas card. Try The Christmas Post, download the source and follow a beginner-friendly guide to put it online.">
+  <title>The Christmas Post — Neptolyn Projects</title>
+  <link rel="icon" type="image/png" href="../../assets/branding/neptolyn-logo.png">
+  <link rel="stylesheet" href="../../css/style.css?v=2.3.0">
+  <link rel="stylesheet" href="../../css/projects.css?v=2.3.3">
+</head>
+<body>
+  <div class="background-grid"></div>
+  <header class="header">
+    <a class="brand" href="../../" aria-label="Neptolyn home">
+      <span class="brand-mark"><img src="../../assets/branding/neptolyn-logo.png" alt=""><span class="festive-hat" aria-hidden="true"><span class="festive-hat-cuff"></span><span class="festive-hat-pom"></span></span></span>
+      <div class="brand-text"><span>NEPTOLYN</span><small>CREATIVE STUDIO</small></div>
+    </a>
+    <nav class="navigation mobile-project-nav" aria-label="Main navigation">
+      <a href="../../">Home</a>
+      <a href="../../#labs">N-LABS</a>
+      <a class="active" href="../">Projects</a>
+      <a href="../../#motion">Motion Studio</a>
+      <a href="../../#journal">Lab Notes</a>
+      <a href="../../#about">About</a>
+
+    </nav>
+  </header>
+  <main class="project-page">
+    <nav class="project-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">Home</a><span aria-hidden="true">/</span><a href="../">Projects</a><span aria-hidden="true">/</span><span aria-current="page">The Christmas Post</span>
+    </nav>
+    <section class="project-page-hero" aria-labelledby="project-title">
+      <div>
+        <p class="project-kicker">December 2026 <span class="project-divider" aria-hidden="true">/</span> Free download</p>
+        <h1 id="project-title">The Christmas Post</h1>
+        <p class="project-lead">This card started as a little Christmas surprise for colleagues. Open the envelope, read the letter and unwrap the gift. If you like it, download the template and make your own.</p>
+        <ul class="project-tech" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        <div class="project-actions">
+          <a class="button primary" href="demo/">Try the live demo</a>
+          <a class="button secondary" href="downloads/christmas-post-template.zip" download>Download the code</a>
+        </div>
+        <p class="project-note"><a class="module-link" href="#guide">Follow the setup guide ↓</a> &nbsp;·&nbsp; No dependencies or build tools.</p>
+      </div>
+      <a class="project-art" href="demo/" aria-label="Open the interactive Christmas card">
+        <div class="post-preview" aria-hidden="true">
+          <img class="preview-branch" src="demo/assets/illustrations/evergreen.svg" alt="">
+          <div class="preview-title">A little something<br>for Christmas.</div>
+          <div class="preview-envelope">
+            <img class="preview-postmark" src="demo/assets/illustrations/postmark.svg" alt="">
+            <span class="preview-stamp">✦<small>POST</small></span>
+            <img class="preview-botanical" src="demo/assets/illustrations/botanical.svg" alt="">
+            <span class="preview-address"><small>SPECIAL DELIVERY</small><em>For you.</em>With warm Christmas wishes</span>
+            <span class="preview-seal">✦</span>
+          </div>
+        </div>
+      </a>
+    </section>
+    <div class="project-guide" id="guide">
+      <section class="guide-main" aria-labelledby="guide-title">
+        <h2 id="guide-title">Make your own card</h2>
+        <p>You don’t need to know how to code for this. You only need to edit one file to change the names and messages, then open the card in a browser.</p>
+        <article class="guide-step" id="download">
+          <span class="step-no" aria-hidden="true">1</span>
+          <h3>Download and extract the template</h3>
+          <p>Download the ZIP and extract it to a folder on your computer. Look for <code>index.html</code>, the <code>css/</code>, <code>js/</code> and <code>assets/</code> folders, and the included README. Keep them together.</p>
+          <a class="button primary" href="downloads/christmas-post-template.zip" download>Download ZIP</a>
+        </article>
+        <article class="guide-step" id="personalise">
+          <span class="step-no" aria-hidden="true">2</span>
+          <h3>Personalise the message</h3>
+          <p>Open <code>js/card-config.js</code> in a text editor, such as Notepad or VS Code. Change the text inside the quotes, leaving the commas and other punctuation in place. The year updates automatically unless you set it to a particular year.</p>
+          <div class="code-sample"><pre><code>sender: "Your name",
+recipient: "Alex",
+letterFirst: "Wishing you a lovely Christmas!",
+letterSecond: "Here's to a wonderful year ahead.",</code></pre></div>
+          <p>There are also fields for the surprise keepsake, signature and closing line. Use a short name so it fits the envelope. If you're adding double quotes inside a message, escape them with <code>\&quot;</code>.</p>
+          <p>Want to change the look? The main colours are defined at the top of <code>css/base.css</code>. Other stationery and gift colours are in the individual CSS files.</p>
+        </article>
+        <article class="guide-step" id="test">
+          <span class="step-no" aria-hidden="true">3</span>
+          <h3>Test it on your computer</h3>
+          <p>Open the extracted <code>index.html</code> in a browser. Click the envelope, read the letter, unwrap the gift and return to the start. Refresh the browser every time you edit the configuration file.</p>
+          <p>Try a narrower browser window as well, so you know the card works for friends opening it on a phone.</p>
+        </article>
+        <article class="guide-step" id="deploy">
+          <span class="step-no" aria-hidden="true">4</span>
+          <h3>Put it online with Cloudflare Pages</h3>
+          <p>You can host this static website using Cloudflare Pages. No server, npm installation or paid domain is required for a basic Pages site.</p>
+          <ol>
+            <li>Sign in to your <a href="https://dash.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare dashboard</a> and open Workers &amp; Pages.</li>
+            <li>Create a Pages application using the direct upload / drag-and-drop option.</li>
+            <li>Give your project a unique name. Upload the extracted folder containing <code>index.html</code>, or ZIP its contents so <code>index.html</code> is at the archive root.</li>
+            <li>Deploy, then open the <code>.pages.dev</code> address provided by Cloudflare. Check the letter and surprise again.</li>
+          </ol>
+          <p>For future updates, edit your local files and create a new deployment for the same project. If the interface changes, follow <a href="https://developers.cloudflare.com/pages/get-started/direct-upload/" target="_blank" rel="noopener noreferrer">Cloudflare's direct upload documentation</a>.</p>
+        </article>
+        <article class="guide-step" id="share">
+          <span class="step-no" aria-hidden="true">5</span>
+          <h3>Share your card</h3>
+          <p>Send the link after checking the published card. You can also override the recipient name using <code>?to=Alex</code> at the end of the URL. This affects the greeting and envelope, not the message itself.</p>
+          <div class="code-sample"><pre><code>https://your-card.pages.dev/?to=Alex</code></pre></div>
+          <p><strong>A note about privacy:</strong> a public static site and the text in its source are visible to anyone who can access it. Names in URLs may appear in browser history or logs. Avoid sensitive information; the card isn't password-protected.</p>
+        </article>
+        <p class="project-footer">Built with HTML, CSS and JavaScript. Have fun making it your own!</p>
+      </section>
+      <aside class="project-aside" aria-label="Project details">
+        <div class="aside-card">
+          <h2>At a glance</h2>
+          <dl>
+            <div><dt>Difficulty</dt><dd>Beginner friendly</dd></div>
+            <div><dt>What you need</dt><dd>A browser and text editor</dd></div>
+            <div><dt>What's included</dt><dd>Envelope, letter, gift reveal, illustrations and editable configuration</dd></div>
+            <div><dt>Version</dt><dd>Public template 1.0.0</dd></div>
+          </dl>
+          <a class="button secondary" href="downloads/christmas-post-template.zip" download>Download source</a>
+        </div>
+        <div class="aside-card">
+          <h2>In this guide</h2>
+          <ul>
+            <li><a href="#download">Download the template</a></li>
+            <li><a href="#personalise">Personalise the message</a></li>
+            <li><a href="#test">Test your card</a></li>
+            <li><a href="#deploy">Deploy it</a></li>
+            <li><a href="#share">Share it</a></li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <h2>How it works</h2>
+          <p>The HTML holds the envelope, letter and gift. CSS creates the stationery, snow and animations. JavaScript controls each reveal and reads the personalisation settings.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="footer"><span>© 2026 NEPTOLYN</span><span>BUILD. EXPERIMENT. EVOLVE.</span><a href="../">More projects</a><div class="footer-socials">
+            <a href="https://github.com/NeptoLyn"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Neptolyn on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+<path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.15 3.1-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/>
+</svg></a>
+
+            <a href="https://www.instagram.com/neptolyn.ai/"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Neptolyn on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+<rect x="3" y="3" width="18" height="18" rx="5"/>
+<circle cx="12" cy="12" r="4"/>
+<circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+</svg></a>
+
+            <a href="https://www.facebook.com/Neptolyn/"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Neptolyn on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+<path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.8 1.8-1.8H18V2.4a28 28 0 0 0-2.9-.2c-3 0-5.1 1.8-5.1 5.2v2.1H7V13h3v9h4Z"/>
+</svg></a>
+        </div>
+  </footer>
+</body>
+</html>

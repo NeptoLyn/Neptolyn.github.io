@@ -5,10 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>NEPTOLYN | Build. Experiment. Evolve.</title>
-    <meta name="description" content="An independent digital space for technology, infrastructure, artificial intelligence and creative experimentation.">
+    <meta name="description" content="Neptolyn: websites, home lab projects, short films, creative experiments and free resources.">
 
     <link rel="icon" type="image/png" href="assets/branding/neptolyn-logo.png">
-    <link rel="stylesheet" href="css/style.css?v=2.1.10">
+    <link rel="stylesheet" href="css/style.css?v=2.3.0">
+    <link rel="stylesheet" href="css/projects.css?v=2.3.3">
 </head>
 
 <body>
@@ -17,27 +18,25 @@
 
     <header class="header">
         <a href="#home" class="brand">
-            <img src="assets/branding/neptolyn-logo.png" alt="Neptolyn">
+            <span class="brand-mark"><img src="assets/branding/neptolyn-logo.png" alt="Neptolyn"><span class="festive-hat" aria-hidden="true"><span class="festive-hat-cuff"></span><span class="festive-hat-pom"></span></span></span>
             <div class="brand-text">
                 <span>NEPTOLYN</span>
-                <small>DIGITAL LABORATORY</small>
+                <small>CREATIVE STUDIO</small>
             </div>
         </a>
 
         <nav class="navigation">
             <a href="#home" class="active">Home</a>
             <a href="#labs">N-LABS</a>
-            <a href="#projects">Projects</a>
-            <a href="#studio">AI Studio</a>
-            <a href="#motion">Motion</a>
-            <a href="#journal">Journal</a>
+            <a href="projects/">Projects</a>
+            <a href="#motion">Motion Studio</a>
+            <a href="#journal">Lab Notes</a>
             <a href="#about">About</a>
-            <a href="#connect">Connect</a>
         </nav>
 
         <div class="system-status">
             <span class="status-dot"></span>
-            PLATFORM LIVE
+            INDEPENDENT STUDIO
         </div>
     </header>
 
@@ -48,7 +47,7 @@
             <div class="hero-content">
 
                 <div class="eyebrow">
-                    // INDEPENDENT DIGITAL LABORATORY
+                    INDEPENDENT CREATIVE STUDIO
                 </div>
 
                 <h1>
@@ -58,18 +57,16 @@
                 </h1>
 
                 <p>
-                    Exploring the intersection of technology,
-                    infrastructure, artificial intelligence
-                    and digital creativity.
+                    Websites, home lab projects, short films and the occasional experiment. Browse the latest builds, try something new or take an idea and make it your own.
                 </p>
 
                 <div class="hero-actions">
-                    <a href="#projects" class="button primary">
-                        Explore Projects
+                    <a href="projects/" class="button primary">
+                        Explore projects
                     </a>
 
                     <a href="#labs" class="button secondary">
-                        Enter N-LABS
+                        Explore N-Labs
                     </a>
                 </div>
 
@@ -87,50 +84,41 @@
         <section class="workspace">
 
             <div class="section-heading">
-                <span>// 01 — EXPLORE</span>
-                <h2>Digital Workspace</h2>
+                <h2>Explore Neptolyn</h2>
             </div>
 
             <div class="card-grid">
 
                 <article class="module-card" id="labs">
-                    <span class="module-number">01 / INFRASTRUCTURE</span>
                     <h3>N-LABS</h3>
                     <p>
-                        Homelab infrastructure, networking,
-                        self-hosted services and automation.
+                        A look at a home lab in practice: networking, self-hosted apps and automations that save time.
                     </p>
-                    <span class="module-status">ACTIVE PROJECT</span>
+                    <a class="module-link" href="#labs-experience">Inside N-Labs <span aria-hidden="true">→</span></a>
                 </article>
 
                 <article class="module-card" id="projects">
-                    <span class="module-number">02 / DEVELOPMENT</span>
                     <h3>Projects</h3>
                     <p>
-                        Software, technical experiments
-                        and personal technology projects.
+                        Tools, websites and small builds you can use. Look for the source code and setup guides.
                     </p>
-                    <span class="module-status">IN DEVELOPMENT</span>
+                    <a class="module-link" href="projects/">Browse projects <span aria-hidden="true">→</span></a>
                 </article>
 
                 <article class="module-card" id="studio">
-                    <span class="module-number">03 / CREATIVITY</span>
-                    <h3>AI Studio</h3>
+                    <h3>Creative Studio</h3>
                     <p>
-                        Artificial intelligence, generative media
-                        and digital creative experiments.
+                        Short films, 3D animations and the process behind them.
                     </p>
-                    <span class="module-status">EXPERIMENTAL</span>
+                    <a class="module-link" href="#motion">Watch the films <span aria-hidden="true">→</span></a>
                 </article>
 
                 <article class="module-card" id="journal">
-                    <span class="module-number">04 / KNOWLEDGE</span>
-                    <h3>Journal</h3>
+                    <h3>Lab Notes</h3>
                     <p>
-                        Technical documentation, discoveries
-                        and project development updates.
+                        What worked, what didn’t, and how things were put together.
                     </p>
-                    <span class="module-status">COMING SOON</span>
+                    <a class="module-link" href="projects/christmas-post/#guide">Read the first guide <span aria-hidden="true">→</span></a>
                 </article>
 
             </div>
@@ -145,20 +133,18 @@
             <div class="labs-experience-content">
 
                 <span class="labs-eyebrow">
-                    // N-LABS — EXPERIMENT 003
+                    NMS-003 / N-LABS
                 </span>
 
-                <h2>Beyond the<br><span>known.</span></h2>
+                <h2>Inside<br><span>N-Labs</span></h2>
 
                 <p>
-                    Exploring the architecture of tomorrow.
-                    From intelligent systems to experimental
-                    technology, curiosity is where it begins.
+                    N-Labs is a home setup for trying things out: running self-hosted services, testing network setups and automating small jobs. The film alongside it was made in Blender.
                 </p>
 
                 <div class="labs-experience-meta">
                     <span class="labs-live-dot"></span>
-                    THE NEXT FRONTIER
+                    The Next Frontier · A Blender short
                 </div>
 
             </div>
@@ -190,7 +176,6 @@
         <section class="motion-section" id="motion">
 
             <div class="section-heading">
-                <span>// 02 — MOTION</span>
                 <h2>Motion Studio</h2>
             </div>
 
@@ -215,15 +200,13 @@
                 <div class="motion-content">
 
                     <span class="motion-label">
-                        FEATURED EXPERIMENT / NMS-002
+                        NMS-002 · DECEMBER 2026
                     </span>
 
-                    <h3>The <span>Pulse.</span></h3>
+                    <h3>The <span>Pulse</span></h3>
 
                     <p>
-                        An exploration of motion, energy and digital
-                        identity. Created within Neptolyn Motion Studio,
-                        where technology meets creative experimentation.
+                        The Pulse started with a simple idea: bring the Neptolyn logo to life in Blender. The result is a short film built around lighting, materials and movement.
                     </p>
 
                     <div class="motion-tags">
@@ -232,11 +215,7 @@
                         <span>PROCEDURAL DESIGN</span>
                     </div>
 
-                    <div class="motion-meta">
-                        <span>RELEASE / DEC 2026</span>
-                        <span>VERSION / 1.0</span>
-                        <span>STATUS / RELEASED</span>
-                    </div>
+
 
                 </div>
 
@@ -245,86 +224,18 @@
         </section>
 
         <section class="about-section" id="about">
-            <span>// 03 — IDENTITY</span>
-            <h2>Beyond the ordinary.</h2>
+            <h2>About Neptolyn</h2>
             <p>
-                Neptolyn is an independent digital space dedicated
-                to learning, building and exploring what technology
-                makes possible.
+                Neptolyn started as a place to share projects that would otherwise stay on a computer. Some are practical, others are just for fun. The idea is to share what works, what doesn’t, and the code or steps whenever possible.
             </p>
-        </section>
-
-
-        <!-- NEPTOLYN SOCIAL INTEGRATION -->
-
-        <section class="connect-section" id="connect">
-
-            <div class="section-heading">
-                <span>// 04 &mdash; CONNECT</span>
-                <h2>Beyond the platform.</h2>
-            </div>
-
-            <p class="connect-intro">
-                Follow the experiments, explore the code and stay
-                connected with the evolution of Neptolyn.
-            </p>
-
-            <div class="social-grid">
-
-                <a class="social-card"
-                   href="https://github.com/NeptoLyn"
-                   target="_blank" rel="noopener noreferrer">
-                    <div class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-<path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.15 3.1-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/>
-</svg></div>
-                    <div class="social-info">
-                        <h3>GitHub</h3>
-                        <span>@NeptoLyn</span>
-                        <p>Code, projects and experiments.</p>
-                    </div>
-                    <span class="social-arrow">&#8599;</span>
-                </a>
-
-                <a class="social-card"
-                   href="https://www.instagram.com/neptolyn.ai/"
-                   target="_blank" rel="noopener noreferrer">
-                    <div class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-<rect x="3" y="3" width="18" height="18" rx="5"/>
-<circle cx="12" cy="12" r="4"/>
-<circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
-</svg></div>
-                    <div class="social-info">
-                        <h3>Instagram</h3>
-                        <span>@neptolyn.ai</span>
-                        <p>AI, motion and digital creativity.</p>
-                    </div>
-                    <span class="social-arrow">&#8599;</span>
-                </a>
-
-                <a class="social-card"
-                   href="https://www.facebook.com/Neptolyn/"
-                   target="_blank" rel="noopener noreferrer">
-                    <div class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-<path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.8 1.8-1.8H18V2.4a28 28 0 0 0-2.9-.2c-3 0-5.1 1.8-5.1 5.2v2.1H7V13h3v9h4Z"/>
-</svg></div>
-                    <div class="social-info">
-                        <h3>Facebook</h3>
-                        <span>Neptolyn</span>
-                        <p>Updates and announcements.</p>
-                    </div>
-                    <span class="social-arrow">&#8599;</span>
-                </a>
-
-            </div>
-
         </section>
 
     </main>
 
-    <footer class="footer">
+    <footer class="footer" id="connect">
         <span>© 2026 NEPTOLYN</span>
         <span>BUILD. EXPERIMENT. EVOLVE.</span>
-<span>VERSION 2.1 / MOTION STUDIO</span>
+<span>V2.3 / THE HUMAN ELEMENT</span>
         <div class="footer-socials">
             <a href="https://github.com/NeptoLyn"
                target="_blank" rel="noopener noreferrer"
@@ -349,7 +260,7 @@
 
     </footer>
 
-    <script src="js/main.js?v=2.1.7"></script>
+    <script src="js/main.js?v=2.3.0"></script>
 
 </body>
 </html>

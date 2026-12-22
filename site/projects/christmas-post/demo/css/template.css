@@ -1,0 +1,22 @@
+/* Reusable template: long names, keyboard focus and the original stationery. */
+.address strong {
+    max-width: 76%;
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+    text-align: center;
+}
+.letter h2, .gift-stage h2, .intro p, .signature, .keepsake-edition {
+    overflow-wrap: anywhere;
+}
+button:focus-visible, .letter:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
+}
+@media (max-width: 480px) {
+    .address strong { font-size: clamp(24px, 7vw, 36px); max-width: 72%; }
+    .gift-result, .letter { overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .snowfall { display: none; }
+}

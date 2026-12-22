@@ -1,0 +1,126 @@
+﻿/* Christmas Wonderland v0.4.1 */
+
+.wonderland {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.wonderland-tree {
+    position: absolute;
+    bottom: 12px;
+    width: clamp(180px, 24vw, 370px);
+    opacity: .95;
+    filter: drop-shadow(0 10px 20px #00000025);
+}
+
+.tree-left {
+    left: 1.5%;
+}
+
+.tree-right {
+    right: 1.5%;
+    transform: scaleX(-1);
+}
+
+.hanging-ornaments {
+    position: absolute;
+    top: 0;
+    width: clamp(90px, 12vw, 175px);
+    transform-origin: top center;
+    animation: ornament-sway 7s ease-in-out infinite;
+    opacity: .9;
+}
+
+.ornaments-left {
+    left: 3%;
+}
+
+.ornaments-right {
+    right: 3%;
+    animation-delay: -3.5s;
+}
+
+.tree-ambient {
+    position: absolute;
+    bottom: -60px;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(
+        ellipse,
+        #d7bb7d20,
+        transparent 65%
+    );
+}
+
+.ambient-left {
+    left: -30px;
+}
+
+.ambient-right {
+    right: -30px;
+}
+
+.light {
+    r: 3.8px;
+    filter: drop-shadow(0 0 7px #ffd78b);
+}
+
+.gift-result:focus {
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
+}
+
+@keyframes ornament-sway {
+    0%, 100% {
+        transform: rotate(-2deg);
+    }
+
+    50% {
+        transform: rotate(2deg);
+    }
+}
+
+@media (max-width: 1000px) {
+    .wonderland-tree {
+        width: 190px;
+        opacity: .65;
+    }
+
+    .hanging-ornaments {
+        width: 95px;
+    }
+}
+
+@media (max-width: 700px) {
+    .wonderland-tree {
+        width: 130px;
+        opacity: .35;
+        bottom: -15px;
+    }
+
+    .tree-left {
+        left: -25px;
+    }
+
+    .tree-right {
+        right: -25px;
+    }
+
+    .hanging-ornaments {
+        width: 65px;
+        opacity: .55;
+    }
+
+    .tree-ambient {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hanging-ornaments {
+        animation: none;
+    }
+}

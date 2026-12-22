@@ -1,0 +1,192 @@
+﻿/* Christmas atmosphere */
+
+body {
+    background-image:
+        radial-gradient(
+            ellipse at 50% 30%,
+            #ffffff06,
+            transparent 65%
+        );
+}
+
+.experience {
+    position: relative;
+    z-index: 1;
+}
+
+.snowfall {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.snowflake {
+    position: absolute;
+    top: -20px;
+    width: var(--size);
+    height: var(--size);
+    left: var(--left);
+    background: #f5efdf;
+    border-radius: 50%;
+    opacity: 0;
+    animation: snowfall var(--duration) var(--delay) linear infinite;
+}
+
+@keyframes snowfall {
+    0% {
+        transform: translate3d(0, -20px, 0);
+        opacity: 0;
+    }
+    10% {
+        opacity: var(--opacity);
+    }
+    90% {
+        opacity: var(--opacity);
+    }
+    100% {
+        transform: translate3d(var(--drift), 105vh, 0);
+        opacity: 0;
+    }
+}
+
+/* Authentic postal details */
+
+.postmark {
+    position: absolute;
+    top: 30px;
+    right: 78px;
+    width: 90px;
+    height: 90px;
+    color: #53645d;
+    opacity: 0.48;
+    transform: rotate(-15deg);
+    pointer-events: none;
+}
+
+.postmark svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* Decorative botanical details */
+
+.botanical {
+    position: absolute;
+    width: 115px;
+    height: 115px;
+    bottom: 10px;
+    left: 12px;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.botanical svg {
+    width: 100%;
+    height: 100%;
+}
+
+.envelope {
+    background-image:
+        url("../assets/textures/paper.svg"),
+        repeating-linear-gradient(
+            0deg,
+            transparent 0px,
+            transparent 3px,
+            #8a795507 4px
+        );
+}
+
+.letter {
+    background-image: url("../assets/textures/paper.svg");
+}
+
+@media (max-width: 480px) {
+    .postmark {
+        width: 58px;
+        height: 58px;
+        top: 20px;
+        right: 55px;
+    }
+
+    .botanical {
+        width: 75px;
+        height: 75px;
+        bottom: 6px;
+        left: 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .snowfall {
+        display: none;
+    }
+}
+
+/* Enhanced layered snowfall */
+
+.snowflake {
+    background: #fffdf5;
+    filter: blur(var(--blur, 0px));
+    box-shadow: 0 0 4px #ffffff20;
+    will-change: transform, opacity;
+}
+
+@media (max-width: 600px) {
+    .snowflake:nth-child(n+51) {
+        display: none;
+    }
+}
+
+/* Crystalline snowfall v0.3.2 */
+
+.snowflake {
+    box-shadow: none;
+    filter: none;
+    animation-name: crystal-fall;
+}
+
+.snowflake.crystal {
+    background: transparent;
+    background-image: var(--flake-image);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 0;
+}
+
+.snowflake.particle {
+    background: #fffdf5;
+    border-radius: 50%;
+    filter: blur(0.5px);
+}
+
+@keyframes crystal-fall {
+    0% {
+        transform: translate3d(0, -30px, 0)
+                   rotate(var(--rotation));
+        opacity: 0;
+    }
+
+    10% {
+        opacity: var(--opacity);
+    }
+
+    90% {
+        opacity: var(--opacity);
+    }
+
+    100% {
+        transform: translate3d(var(--drift), 110vh, 0)
+                   rotate(calc(var(--rotation) + var(--spin)));
+        opacity: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .snowflake.crystal {
+        width: calc(var(--size) * 0.8);
+        height: calc(var(--size) * 0.8);
+    }
+}

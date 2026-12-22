@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+    <g stroke="#fffdf5" stroke-width="1.6"
+       stroke-linecap="round" fill="none">
+        <g id="arm">
+            <path d="M24 24V3 M24 13L16 8 M24 13L32 8"/>
+        </g>
+        <use href="#arm" transform="rotate(60 24 24)"/>
+        <use href="#arm" transform="rotate(120 24 24)"/>
+        <use href="#arm" transform="rotate(180 24 24)"/>
+        <use href="#arm" transform="rotate(240 24 24)"/>
+        <use href="#arm" transform="rotate(300 24 24)"/>
+        <polygon points="24,16 31,20 31,28 24,32 17,28 17,20"/>
+    </g>
+</svg>

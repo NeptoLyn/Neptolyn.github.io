@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 115">
+
+<defs>
+    <pattern id="paper" width="4" height="4"
+             patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r=".4"
+                fill="#fff" opacity=".15"/>
+    </pattern>
+</defs>
+
+<rect x="2" y="2" width="86" height="111"
+      fill="#f3e8cd"/>
+
+<rect x="7" y="7" width="76" height="101"
+      fill="#234c40"/>
+
+<rect x="7" y="7" width="76" height="101"
+      fill="url(#paper)"/>
+
+<rect x="11" y="11" width="68" height="93"
+      fill="none" stroke="#d7bb7d" stroke-width=".8"/>
+
+<g fill="#e7d2a0" text-anchor="middle">
+    <text x="45" y="23" font-size="9"
+          font-family="Georgia" letter-spacing="3">POST</text>
+
+    <path d="M45 31L49 40L59 41L51 48
+             L54 58L45 52L36 58L39 48
+             L31 41L41 40Z"/>
+
+    <path d="M45 55L24 79H66Z"
+          fill="none" stroke="#e7d2a0"/>
+
+    <path d="M45 65L19 88H71Z"
+          fill="none" stroke="#e7d2a0"/>
+
+    <text x="45" y="99" font-size="9"
+          font-family="Georgia" letter-spacing="2">25</text>
+</g>
+
+</svg>

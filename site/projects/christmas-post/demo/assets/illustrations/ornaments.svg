@@ -1,0 +1,52 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+
+<defs>
+    <linearGradient id="gold">
+        <stop offset="0" stop-color="#a98b50"/>
+        <stop offset=".5" stop-color="#ead3a0"/>
+        <stop offset="1" stop-color="#b99a58"/>
+    </linearGradient>
+</defs>
+
+<g stroke="#d7bb7d" stroke-width="1" opacity=".7">
+    <path d="M45 0V115"/>
+    <path d="M110 0V185"/>
+    <path d="M165 0V80"/>
+</g>
+
+<!-- Burgundy ornament -->
+<g transform="translate(45 145)">
+    <rect x="-7" y="-34" width="14" height="10"
+          rx="2" fill="url(#gold)"/>
+    <circle r="30" fill="#963f3b"/>
+    <circle r="23" fill="none"
+            stroke="#d7bb7d" stroke-width="1"/>
+    <path d="M-29 0H29 M0 -29V29"
+          stroke="#d7bb7d" stroke-width="1"/>
+    <path d="M0 -15L4 -4L15 0L4 4
+             L0 15L-4 4L-15 0L-4 -4Z"
+          fill="#d7bb7d"/>
+</g>
+
+<!-- Gold ornament -->
+<g transform="translate(110 217)">
+    <rect x="-7" y="-36" width="14" height="10"
+          rx="2" fill="#d7bb7d"/>
+    <circle r="32" fill="url(#gold)"/>
+    <ellipse rx="15" ry="31" fill="none"
+             stroke="#8c7043" opacity=".5"/>
+    <path d="M-31 0H31" stroke="#8c7043" opacity=".5"/>
+</g>
+
+<!-- Ivory ornament -->
+<g transform="translate(165 104)">
+    <rect x="-5" y="-28" width="10" height="8"
+          rx="2" fill="url(#gold)"/>
+    <circle r="24" fill="#e5d9bb"/>
+    <g stroke="#a34e49" fill="none" stroke-width="1.5">
+        <path d="M0 -18V18 M-16 -9L16 9 M-16 9L16 -9"/>
+        <circle r="10"/>
+    </g>
+</g>
+
+</svg>

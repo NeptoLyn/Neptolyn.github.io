@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 100 100">
+
+    <defs>
+        <path id="top"
+              d="M 15,50 A 35,35 0 0,1 85,50"/>
+
+        <path id="bottom"
+              d="M 10,50 A 40,40 0 0,0 90,50"/>
+    </defs>
+
+    <circle cx="50" cy="50" r="46"
+            fill="none" stroke="#53645d"
+            stroke-width="1.5"/>
+
+    <circle cx="50" cy="50" r="30"
+            fill="none" stroke="#53645d"
+            stroke-width="0.7"/>
+
+    <g fill="#53645d"
+       font-family="Arial, sans-serif"
+       font-size="9"
+       letter-spacing="2">
+
+        <text>
+            <textPath href="#top"
+                      startOffset="50%"
+                      text-anchor="middle">
+                SPECIAL DELIVERY
+            </textPath>
+        </text>
+
+        <text>
+            <textPath href="#bottom"
+                      startOffset="50%"
+                      text-anchor="middle">
+                CHRISTMAS POST
+            </textPath>
+        </text>
+
+    </g>
+
+    <g fill="#53645d"
+       font-family="Georgia, serif"
+       text-anchor="middle">
+
+        <text x="50" y="46" font-size="12">DEC</text>
+        <text x="50" y="60" font-size="15">25</text>
+
+    </g>
+
+</svg>

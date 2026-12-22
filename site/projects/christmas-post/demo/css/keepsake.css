@@ -1,0 +1,276 @@
+﻿/* Christmas Keepsake v0.4.4 */
+
+.letter,
+.gift-result {
+    position: relative;
+
+    background-color: #f7efdf;
+
+    background-image:
+        url("../assets/textures/paper.svg"),
+        radial-gradient(
+            ellipse at top,
+            #fffdf5,
+            #f5ecd8 65%,
+            #e8dcc1
+        );
+
+    border: 1px solid #c9ad72;
+    border-radius: 3px;
+
+    box-shadow:
+        inset 0 0 0 7px #f7efdf,
+        inset 0 0 0 8px #c9ad7280,
+        0 25px 65px #00000040,
+        0 0 90px #d7bb7d15;
+}
+
+/* The final Christmas keepsake */
+
+.gift-result {
+    padding: clamp(35px, 6vw, 65px);
+    isolation: isolate;
+}
+
+.gift-result::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+
+    background:
+        url("../assets/illustrations/signature-frame.svg")
+        center / 100% 100% no-repeat;
+
+    pointer-events: none;
+    opacity: .8;
+    z-index: -1;
+}
+
+.gift-result::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+
+    border-radius: inherit;
+    box-shadow: 0 0 55px #e6c98225;
+
+    pointer-events: none;
+    z-index: -1;
+
+    animation: keepsake-glow 5s ease-in-out infinite;
+}
+
+/* Decorative Christmas star */
+
+.keepsake-star {
+    display: block;
+    margin: 0 auto 15px;
+
+    color: #b69a5e;
+    font-size: 46px;
+    line-height: 1;
+
+    text-shadow:
+        0 0 12px #d7bb7d70,
+        0 0 30px #d7bb7d40;
+
+    animation: keepsake-star-glow 4s ease-in-out infinite;
+}
+
+/* Small commemorative heading */
+
+.keepsake-edition {
+    display: block;
+    margin: 0 auto 22px;
+
+    color: #94733d;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* Elegant heading */
+
+.gift-result h2 {
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Georgia,
+        serif;
+
+    font-size: clamp(32px, 5vw, 49px);
+    font-weight: normal;
+    font-style: italic;
+    line-height: 1.15;
+
+    color: #294b3c;
+    margin-bottom: 24px;
+}
+
+/* Refined message typography */
+
+.gift-result p {
+    max-width: 440px;
+    margin-left: auto;
+    margin-right: auto;
+
+    font-family: Georgia, serif;
+    font-size: clamp(15px, 2.5vw, 18px);
+    line-height: 1.85;
+
+    color: #4c5043;
+}
+
+/* Ornamental divider */
+
+.keepsake-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+
+    width: 75%;
+    margin: 25px auto;
+
+    color: #b69a5e;
+    font-size: 16px;
+}
+
+.keepsake-divider::before,
+.keepsake-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #b69a5e,
+        transparent
+    );
+}
+
+/* Signature */
+
+.gift-result .signature,
+.letter .signature {
+    font-family:
+        "Segoe Script",
+        "Lucida Handwriting",
+        "Palatino Linotype",
+        cursive;
+
+    font-size: clamp(25px, 4vw, 35px);
+    font-weight: normal;
+    font-style: italic;
+
+    color: #873e3b;
+    letter-spacing: -.5px;
+}
+
+/* Commemorative footer */
+
+.keepsake-footer {
+    display: block;
+    margin: 24px auto 18px;
+
+    font-size: 9px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+    text-transform: uppercase;
+
+    color: #94733d;
+}
+
+/* Elegant staged entrance */
+
+.gift-result:not([hidden]) > * {
+    animation: keepsake-reveal .9s ease both;
+}
+
+.gift-result:not([hidden]) > :nth-child(2) {
+    animation-delay: .12s;
+}
+
+.gift-result:not([hidden]) > :nth-child(3) {
+    animation-delay: .24s;
+}
+
+.gift-result:not([hidden]) > :nth-child(4) {
+    animation-delay: .36s;
+}
+
+.gift-result:not([hidden]) > :nth-child(5) {
+    animation-delay: .48s;
+}
+
+.gift-result:not([hidden]) > :nth-child(6) {
+    animation-delay: .60s;
+}
+
+.gift-result:not([hidden]) > :nth-child(7) {
+    animation-delay: .72s;
+}
+
+@keyframes keepsake-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(9px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes keepsake-glow {
+    0%, 100% {
+        opacity: .4;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+@keyframes keepsake-star-glow {
+    0%, 100% {
+        text-shadow: 0 0 8px #d7bb7d40;
+    }
+
+    50% {
+        text-shadow:
+            0 0 15px #d7bb7d90,
+            0 0 35px #d7bb7d60;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .gift-result {
+        padding: 32px 24px;
+    }
+
+    .gift-result::before {
+        inset: 7px;
+    }
+
+    .keepsake-edition {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .keepsake-star {
+        font-size: 35px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gift-result::after,
+    .keepsake-star,
+    .gift-result:not([hidden]) > * {
+        animation: none;
+    }
+}
